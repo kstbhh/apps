@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.68",
+          "buildVersion": "68",
+          "date": "2026-12-28T14:01:18Z",
+          "localizedDescription": "Downloads: a finished download is no longer deleted when iOS's check is interrupted (the 99% restarts and 'File missing'); the browser User-Agent on every stream and download; no restart while finishing or for time away; leftovers cleaned up, including LiveContainer's host folder; artwork cache capped at 300 MB; Settings \u2192 Storage shows unfinished downloads and leftovers. Player asks for a fresh link when one expires.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.68/Shelf-1.0.68.ipa",
+          "size": 21801290,
+          "sha256": "17980547edd391961ed1135a2f33f281ed7a8f73526553195491fb667cb63fe9",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.66",
           "buildVersion": "66",
           "date": "2026-12-28T13:35:29Z",
@@ -52,23 +62,13 @@
           "size": 21708809,
           "sha256": "05662b0a319d54b2da399dcf9b8f8cc9d6a9be1de732a618a35d51081fedd6f2",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.47",
-          "buildVersion": "47",
-          "date": "2026-12-28T12:03:30Z",
-          "localizedDescription": "Redesign, faster metadata, human check for sites, stream judge, endless search, related rows, trailer autoplay, downloads that play offline and heal themselves, Share / Save to Files.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.47/Shelf-1.0.47.ipa",
-          "size": 21585047,
-          "sha256": "3722d3917d0fb41b090a1d0a7e4d2da698f8ec77cec2c89b070a8d6a767b8391",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.66",
-      "versionDate": "2026-12-28T13:35:29Z",
-      "versionDescription": "A second tap on Download no longer adds the same stream twice, and the \u2b07 shows the download's progress. Search paging: requests to a site are spaced out, failed pages are retried, and one page of repeats no longer ends a site. The peek is quicker to fall back to another trailer. Trailers-only plugins add trailers and photos without showing up as sources.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.66/Shelf-1.0.66.ipa",
-      "size": 21762686
+      "version": "1.0.68",
+      "versionDate": "2026-12-28T14:01:18Z",
+      "versionDescription": "Downloads: a finished download is no longer deleted when iOS's check is interrupted (the 99% restarts and 'File missing'); the browser User-Agent on every stream and download; no restart while finishing or for time away; leftovers cleaned up, including LiveContainer's host folder; artwork cache capped at 300 MB; Settings \u2192 Storage shows unfinished downloads and leftovers. Player asks for a fresh link when one expires.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.68/Shelf-1.0.68.ipa",
+      "size": 21801290
     }
   ],
   "news": []
