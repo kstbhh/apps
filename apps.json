@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.102",
+          "buildVersion": "102",
+          "date": "2026-12-28T19:16:33Z",
+          "localizedDescription": "New look: full-width Home banner, watch page with one Play button and a clear version line (Change opens a version sheet), Browse as one page, new Search, Library as one page, cleaner player controls, card zoom into the watch page, Home rails you can reorder or pin, 44 pt tap targets throughout",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.102/Shelf-1.0.102.ipa",
+          "size": 22748250,
+          "sha256": "fc3033468a3a7d4c0ecfff4f43a88aabe52dc4ff640cbba22e492a0f1bf2224a",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.74",
           "buildVersion": "74",
           "date": "2026-12-28T15:40:54Z",
@@ -52,23 +62,13 @@
           "size": 21827512,
           "sha256": "9e85d03809f9cc8d8aaa571c0629564473b8db048874d38d528a7e41a0f09f57",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.68",
-          "buildVersion": "68",
-          "date": "2026-12-28T14:01:18Z",
-          "localizedDescription": "Downloads: a finished download is no longer deleted when iOS's check is interrupted (the 99% restarts and 'File missing'); the browser User-Agent on every stream and download; no restart while finishing or for time away; leftovers cleaned up, including LiveContainer's host folder; artwork cache capped at 300 MB; Settings \u2192 Storage shows unfinished downloads and leftovers. Player asks for a fresh link when one expires.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.68/Shelf-1.0.68.ipa",
-          "size": 21801290,
-          "sha256": "17980547edd391961ed1135a2f33f281ed7a8f73526553195491fb667cb63fe9",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.74",
-      "versionDate": "2026-12-28T15:40:54Z",
-      "versionDescription": "HLS lab (Settings \u2192 Storage \u2192 HLS lab): device tests for the new downloader.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.74/Shelf-1.0.74.ipa",
-      "size": 22018618
+      "version": "1.0.102",
+      "versionDate": "2026-12-28T19:16:33Z",
+      "versionDescription": "New look: full-width Home banner, watch page with one Play button and a clear version line (Change opens a version sheet), Browse as one page, new Search, Library as one page, cleaner player controls, card zoom into the watch page, Home rails you can reorder or pin, 44 pt tap targets throughout",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.102/Shelf-1.0.102.ipa",
+      "size": 22748250
     }
   ],
   "news": []
