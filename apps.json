@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.69",
+          "buildVersion": "69",
+          "date": "2026-12-28T14:34:43Z",
+          "localizedDescription": "Download log in Settings \u2192 Storage (shareable). A finished download is never called missing from a background launch, only after a second check with the app in front.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.69/Shelf-1.0.69.ipa",
+          "size": 21827512,
+          "sha256": "9e85d03809f9cc8d8aaa571c0629564473b8db048874d38d528a7e41a0f09f57",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.68",
           "buildVersion": "68",
           "date": "2026-12-28T14:01:18Z",
@@ -52,23 +62,13 @@
           "size": 21720305,
           "sha256": "43c82f45acf2dd88f92bb0cbdfe94bc75991ef0d2f7b9a7ec4f17a9541c0142d",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.61",
-          "buildVersion": "61",
-          "date": "2026-12-28T12:45:37Z",
-          "localizedDescription": "Better stream ranking and health per video server, trailers on more sites, clearer site checks, gentler search, more Japanese tags, subtitle fixes.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.61/Shelf-1.0.61.ipa",
-          "size": 21708809,
-          "sha256": "05662b0a319d54b2da399dcf9b8f8cc9d6a9be1de732a618a35d51081fedd6f2",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.68",
-      "versionDate": "2026-12-28T14:01:18Z",
-      "versionDescription": "Downloads: a finished download is no longer deleted when iOS's check is interrupted (the 99% restarts and 'File missing'); the browser User-Agent on every stream and download; no restart while finishing or for time away; leftovers cleaned up, including LiveContainer's host folder; artwork cache capped at 300 MB; Settings \u2192 Storage shows unfinished downloads and leftovers. Player asks for a fresh link when one expires.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.68/Shelf-1.0.68.ipa",
-      "size": 21801290
+      "version": "1.0.69",
+      "versionDate": "2026-12-28T14:34:43Z",
+      "versionDescription": "Download log in Settings \u2192 Storage (shareable). A finished download is never called missing from a background launch, only after a second check with the app in front.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.69/Shelf-1.0.69.ipa",
+      "size": 21827512
     }
   ],
   "news": []
