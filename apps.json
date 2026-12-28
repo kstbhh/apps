@@ -1,0 +1,19 @@
+{
+  "name": "kstbhh apps",
+  "identifier": "dev.kstbhh.apps",
+  "sourceURL": "https://raw.githubusercontent.com/kstbhh/apps/main/apps.json",
+  "subtitle": "Personal builds",
+  "apps": [
+    {
+      "name": "Shelf",
+      "bundleIdentifier": "dev.kstbhh.shelf",
+      "developerName": "kstbhh",
+      "subtitle": "Personal media library",
+      "localizedDescription": "A personal media library.",
+      "iconURL": "https://raw.githubusercontent.com/kstbhh/apps/main/shelf-icon.png",
+      "tintColor": "D89A2C",
+      "versions": []
+    }
+  ],
+  "news": []
+}
