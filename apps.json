@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.74",
+          "buildVersion": "74",
+          "date": "2026-12-28T15:40:54Z",
+          "localizedDescription": "HLS lab (Settings \u2192 Storage \u2192 HLS lab): device tests for the new downloader.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.74/Shelf-1.0.74.ipa",
+          "size": 22018618,
+          "sha256": "2dc63fa210f99cbb1d724652801861d074ae258f187d313a559641bda56654bd",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.72",
           "buildVersion": "72",
           "date": "2026-12-28T15:24:57Z",
@@ -52,23 +62,13 @@
           "size": 21801290,
           "sha256": "17980547edd391961ed1135a2f33f281ed7a8f73526553195491fb667cb63fe9",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.66",
-          "buildVersion": "66",
-          "date": "2026-12-28T13:35:29Z",
-          "localizedDescription": "A second tap on Download no longer adds the same stream twice, and the \u2b07 shows the download's progress. Search paging: requests to a site are spaced out, failed pages are retried, and one page of repeats no longer ends a site. The peek is quicker to fall back to another trailer. Trailers-only plugins add trailers and photos without showing up as sources.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.66/Shelf-1.0.66.ipa",
-          "size": 21762686,
-          "sha256": "d58b4c2d2edd048a2db03c3f486af3d400d4e5637a7365045484d443f9876b51",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.72",
-      "versionDate": "2026-12-28T15:24:57Z",
-      "versionDescription": "Cast photos on title pages; artwork cached smaller; Settings \u2192 Playback \u2192 Show subtitles (subtitles no longer come on by themselves for versions that aren't subtitled).",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.72/Shelf-1.0.72.ipa",
-      "size": 21839887
+      "version": "1.0.74",
+      "versionDate": "2026-12-28T15:40:54Z",
+      "versionDescription": "HLS lab (Settings \u2192 Storage \u2192 HLS lab): device tests for the new downloader.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.74/Shelf-1.0.74.ipa",
+      "size": 22018618
     }
   ],
   "news": []
