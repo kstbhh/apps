@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.70",
+          "buildVersion": "70",
+          "date": "2026-12-28T14:55:27Z",
+          "localizedDescription": "Fix: finished HLS downloads were deleted as leftovers on iOS 26 (paths reported as /.nofollow/private/var/\u2026). Update before downloading again.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.70/Shelf-1.0.70.ipa",
+          "size": 21827452,
+          "sha256": "604291957a84c80b0873b892d02948413e5b144307b21d9698030f6aac5d716f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.69",
           "buildVersion": "69",
           "date": "2026-12-28T14:34:43Z",
@@ -52,23 +62,13 @@
           "size": 21732702,
           "sha256": "26f0b2e76f66ff3e6b366f8e83548e5f054e872482666687c19c9a5bdd1c591e",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.64",
-          "buildVersion": "64",
-          "date": "2026-12-28T12:58:01Z",
-          "localizedDescription": "One cover style everywhere, scrolling works with blurred artwork, switching mobile data no longer restarts downloads.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.64/Shelf-1.0.64.ipa",
-          "size": 21720305,
-          "sha256": "43c82f45acf2dd88f92bb0cbdfe94bc75991ef0d2f7b9a7ec4f17a9541c0142d",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.69",
-      "versionDate": "2026-12-28T14:34:43Z",
-      "versionDescription": "Download log in Settings \u2192 Storage (shareable). A finished download is never called missing from a background launch, only after a second check with the app in front.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.69/Shelf-1.0.69.ipa",
-      "size": 21827512
+      "version": "1.0.70",
+      "versionDate": "2026-12-28T14:55:27Z",
+      "versionDescription": "Fix: finished HLS downloads were deleted as leftovers on iOS 26 (paths reported as /.nofollow/private/var/\u2026). Update before downloading again.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.70/Shelf-1.0.70.ipa",
+      "size": 21827452
     }
   ],
   "news": []
