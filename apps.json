@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.64",
+          "buildVersion": "64",
+          "date": "2026-12-28T12:58:01Z",
+          "localizedDescription": "One cover style everywhere, scrolling works with blurred artwork, switching mobile data no longer restarts downloads.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.64/Shelf-1.0.64.ipa",
+          "size": 21720305,
+          "sha256": "43c82f45acf2dd88f92bb0cbdfe94bc75991ef0d2f7b9a7ec4f17a9541c0142d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.61",
           "buildVersion": "61",
           "date": "2026-12-28T12:45:37Z",
@@ -34,11 +44,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.61",
-      "versionDate": "2026-12-28T12:45:37Z",
-      "versionDescription": "Better stream ranking and health per video server, trailers on more sites, clearer site checks, gentler search, more Japanese tags, subtitle fixes.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.61/Shelf-1.0.61.ipa",
-      "size": 21708809
+      "version": "1.0.64",
+      "versionDate": "2026-12-28T12:58:01Z",
+      "versionDescription": "One cover style everywhere, scrolling works with blurred artwork, switching mobile data no longer restarts downloads.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.64/Shelf-1.0.64.ipa",
+      "size": 21720305
     }
   ],
   "news": []
