@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.65",
+          "buildVersion": "65",
+          "date": "2026-12-28T13:03:33Z",
+          "localizedDescription": "Stalled downloads show when data last arrived and restart themselves.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.65/Shelf-1.0.65.ipa",
+          "size": 21732702,
+          "sha256": "26f0b2e76f66ff3e6b366f8e83548e5f054e872482666687c19c9a5bdd1c591e",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.64",
           "buildVersion": "64",
           "date": "2026-12-28T12:58:01Z",
@@ -44,11 +54,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.64",
-      "versionDate": "2026-12-28T12:58:01Z",
-      "versionDescription": "One cover style everywhere, scrolling works with blurred artwork, switching mobile data no longer restarts downloads.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.64/Shelf-1.0.64.ipa",
-      "size": 21720305
+      "version": "1.0.65",
+      "versionDate": "2026-12-28T13:03:33Z",
+      "versionDescription": "Stalled downloads show when data last arrived and restart themselves.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.65/Shelf-1.0.65.ipa",
+      "size": 21732702
     }
   ],
   "news": []
