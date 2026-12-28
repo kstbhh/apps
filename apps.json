@@ -12,7 +12,23 @@
       "localizedDescription": "A personal media library.",
       "iconURL": "https://raw.githubusercontent.com/kstbhh/apps/main/shelf-icon.png",
       "tintColor": "D89A2C",
-      "versions": []
+      "versions": [
+        {
+          "version": "1.0.47",
+          "buildVersion": "47",
+          "date": "2026-12-28T12:03:30Z",
+          "localizedDescription": "Redesign, faster metadata, human check for sites, stream judge, endless search, related rows, trailer autoplay, downloads that play offline and heal themselves, Share / Save to Files.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.47/Shelf-1.0.47.ipa",
+          "size": 21585047,
+          "sha256": "3722d3917d0fb41b090a1d0a7e4d2da698f8ec77cec2c89b070a8d6a767b8391",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.47",
+      "versionDate": "2026-12-28T12:03:30Z",
+      "versionDescription": "Redesign, faster metadata, human check for sites, stream judge, endless search, related rows, trailer autoplay, downloads that play offline and heal themselves, Share / Save to Files.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.47/Shelf-1.0.47.ipa",
+      "size": 21585047
     }
   ],
   "news": []
