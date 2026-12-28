@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.72",
+          "buildVersion": "72",
+          "date": "2026-12-28T15:24:57Z",
+          "localizedDescription": "Cast photos on title pages; artwork cached smaller; Settings \u2192 Playback \u2192 Show subtitles (subtitles no longer come on by themselves for versions that aren't subtitled).",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.72/Shelf-1.0.72.ipa",
+          "size": 21839887,
+          "sha256": "9ee2abdc8b15a8c1e44e1cf06efa889825430fc7e87207405be1359262f7d8ff",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.70",
           "buildVersion": "70",
           "date": "2026-12-28T14:55:27Z",
@@ -52,23 +62,13 @@
           "size": 21762686,
           "sha256": "d58b4c2d2edd048a2db03c3f486af3d400d4e5637a7365045484d443f9876b51",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.65",
-          "buildVersion": "65",
-          "date": "2026-12-28T13:03:33Z",
-          "localizedDescription": "Stalled downloads show when data last arrived and restart themselves.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.65/Shelf-1.0.65.ipa",
-          "size": 21732702,
-          "sha256": "26f0b2e76f66ff3e6b366f8e83548e5f054e872482666687c19c9a5bdd1c591e",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.70",
-      "versionDate": "2026-12-28T14:55:27Z",
-      "versionDescription": "Fix: finished HLS downloads were deleted as leftovers on iOS 26 (paths reported as /.nofollow/private/var/\u2026). Update before downloading again.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.70/Shelf-1.0.70.ipa",
-      "size": 21827452
+      "version": "1.0.72",
+      "versionDate": "2026-12-28T15:24:57Z",
+      "versionDescription": "Cast photos on title pages; artwork cached smaller; Settings \u2192 Playback \u2192 Show subtitles (subtitles no longer come on by themselves for versions that aren't subtitled).",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.72/Shelf-1.0.72.ipa",
+      "size": 21839887
     }
   ],
   "news": []
