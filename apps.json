@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.220",
+          "buildVersion": "220",
+          "date": "2026-12-29T15:00:24Z",
+          "localizedDescription": "Title pages no longer jump to a too-wide layout when they open. The activity log marks what you did yourself and tells downloads of one title apart. Pages opened again within a few minutes load at once. Sources that stop finding anything say so.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.220/Shelf-1.0.220.ipa",
+          "size": 24065503,
+          "sha256": "f06e8f8eade81728559a14518cb4d20fc2d7bc4c5624c82d773d85c4c4324a5c",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.219",
           "buildVersion": "219",
           "date": "2026-12-29T13:53:33Z",
@@ -52,23 +62,13 @@
           "size": 23933222,
           "sha256": "cf6ba172b8a7674a56a9e57562f2707601fe647bfb59116f283cec0eedcc45ab",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.189",
-          "buildVersion": "189",
-          "date": "2026-12-29T09:59:31Z",
-          "localizedDescription": "Downloads: a stream whose missing parts never fill no longer loops; it tries other sites, then stops with the reason.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.189/Shelf-1.0.189.ipa",
-          "size": 23688910,
-          "sha256": "6023ff3dd5997d3379a77f39d5345658fc5ec85dca2b233598312dba36357261",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.219",
-      "versionDate": "2026-12-29T13:53:33Z",
-      "versionDescription": "Settings \u203a Storage \u203a Find chapters in downloads: finds chapters for every download that has none, or for all of them again, with progress and Stop.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.219/Shelf-1.0.219.ipa",
-      "size": 24051757
+      "version": "1.0.220",
+      "versionDate": "2026-12-29T15:00:24Z",
+      "versionDescription": "Title pages no longer jump to a too-wide layout when they open. The activity log marks what you did yourself and tells downloads of one title apart. Pages opened again within a few minutes load at once. Sources that stop finding anything say so.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.220/Shelf-1.0.220.ipa",
+      "size": 24065503
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
