@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.216",
+          "buildVersion": "216",
+          "date": "2026-12-29T11:18:10Z",
+          "localizedDescription": "New player: swipe to seek with the live picture, one progress pill with settings and list cards, speed stepper, chapters on the progress bar (from the file, the site's plugin, or scene detection).",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.216/Shelf-1.0.216.ipa",
+          "size": 23933222,
+          "sha256": "cf6ba172b8a7674a56a9e57562f2707601fe647bfb59116f283cec0eedcc45ab",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.189",
           "buildVersion": "189",
           "date": "2026-12-29T09:59:31Z",
@@ -52,23 +62,13 @@
           "size": 22762629,
           "sha256": "3dafbc91c73863d7e6966066a29fefca476b58192861e7738f6daa2af44e2a07",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.102",
-          "buildVersion": "102",
-          "date": "2026-12-28T19:16:33Z",
-          "localizedDescription": "New look: full-width Home banner, watch page with one Play button and a clear version line (Change opens a version sheet), Browse as one page, new Search, Library as one page, cleaner player controls, card zoom into the watch page, Home rails you can reorder or pin, 44 pt tap targets throughout",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.102/Shelf-1.0.102.ipa",
-          "size": 22748250,
-          "sha256": "fc3033468a3a7d4c0ecfff4f43a88aabe52dc4ff640cbba22e492a0f1bf2224a",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.189",
-      "versionDate": "2026-12-29T09:59:31Z",
-      "versionDescription": "Downloads: a stream whose missing parts never fill no longer loops; it tries other sites, then stops with the reason.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.189/Shelf-1.0.189.ipa",
-      "size": 23688910
+      "version": "1.0.216",
+      "versionDate": "2026-12-29T11:18:10Z",
+      "versionDescription": "New player: swipe to seek with the live picture, one progress pill with settings and list cards, speed stepper, chapters on the progress bar (from the file, the site's plugin, or scene detection).",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.216/Shelf-1.0.216.ipa",
+      "size": 23933222
     }
   ],
   "news": []
