@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.104",
+          "buildVersion": "104",
+          "date": "2026-12-29T06:59:04Z",
+          "localizedDescription": "Fixes: turning a source off no longer crashes; Block screenshots applies at once; version labels match everywhere (Leaked, EN subs\u2026); Version priority has an EN subs row; HLS lab T2 retries with LiveContainer's task ids",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.104/Shelf-1.0.104.ipa",
+          "size": 22762629,
+          "sha256": "3dafbc91c73863d7e6966066a29fefca476b58192861e7738f6daa2af44e2a07",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.102",
           "buildVersion": "102",
           "date": "2026-12-28T19:16:33Z",
@@ -52,23 +62,13 @@
           "size": 21827452,
           "sha256": "604291957a84c80b0873b892d02948413e5b144307b21d9698030f6aac5d716f",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.69",
-          "buildVersion": "69",
-          "date": "2026-12-28T14:34:43Z",
-          "localizedDescription": "Download log in Settings \u2192 Storage (shareable). A finished download is never called missing from a background launch, only after a second check with the app in front.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.69/Shelf-1.0.69.ipa",
-          "size": 21827512,
-          "sha256": "9e85d03809f9cc8d8aaa571c0629564473b8db048874d38d528a7e41a0f09f57",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.102",
-      "versionDate": "2026-12-28T19:16:33Z",
-      "versionDescription": "New look: full-width Home banner, watch page with one Play button and a clear version line (Change opens a version sheet), Browse as one page, new Search, Library as one page, cleaner player controls, card zoom into the watch page, Home rails you can reorder or pin, 44 pt tap targets throughout",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.102/Shelf-1.0.102.ipa",
-      "size": 22748250
+      "version": "1.0.104",
+      "versionDate": "2026-12-29T06:59:04Z",
+      "versionDescription": "Fixes: turning a source off no longer crashes; Block screenshots applies at once; version labels match everywhere (Leaked, EN subs\u2026); Version priority has an EN subs row; HLS lab T2 retries with LiveContainer's task ids",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.104/Shelf-1.0.104.ipa",
+      "size": 22762629
     }
   ],
   "news": []
