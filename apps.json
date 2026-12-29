@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.217",
+          "buildVersion": "217",
+          "date": "2026-12-29T12:18:41Z",
+          "localizedDescription": "Settings without icons. Activity log covers playback, stream links, plugins, downloads and chapters. Find scenes button for downloaded videos.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.217/Shelf-1.0.217.ipa",
+          "size": 24012471,
+          "sha256": "2ac7b57c083d92e15e35174322b0987a5bf33e2f87ec9ab1c7a1e07902349876",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.216",
           "buildVersion": "216",
           "date": "2026-12-29T11:18:10Z",
@@ -52,23 +62,13 @@
           "size": 23681094,
           "sha256": "7769c121b97db8010e0d20773237536f9cfe8b9753d60f78dacd7449a8d8dc23",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.104",
-          "buildVersion": "104",
-          "date": "2026-12-29T06:59:04Z",
-          "localizedDescription": "Fixes: turning a source off no longer crashes; Block screenshots applies at once; version labels match everywhere (Leaked, EN subs\u2026); Version priority has an EN subs row; HLS lab T2 retries with LiveContainer's task ids",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.104/Shelf-1.0.104.ipa",
-          "size": 22762629,
-          "sha256": "3dafbc91c73863d7e6966066a29fefca476b58192861e7738f6daa2af44e2a07",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.216",
-      "versionDate": "2026-12-29T11:18:10Z",
-      "versionDescription": "New player: swipe to seek with the live picture, one progress pill with settings and list cards, speed stepper, chapters on the progress bar (from the file, the site's plugin, or scene detection).",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.216/Shelf-1.0.216.ipa",
-      "size": 23933222
+      "version": "1.0.217",
+      "versionDate": "2026-12-29T12:18:41Z",
+      "versionDescription": "Settings without icons. Activity log covers playback, stream links, plugins, downloads and chapters. Find scenes button for downloaded videos.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.217/Shelf-1.0.217.ipa",
+      "size": 24012471
     }
   ],
   "news": []
