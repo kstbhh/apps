@@ -69,6 +69,32 @@
       "versionDescription": "Settings \u203a Storage \u203a Find chapters in downloads: finds chapters for every download that has none, or for all of them again, with progress and Stop.",
       "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.219/Shelf-1.0.219.ipa",
       "size": 24051757
+    },
+    {
+      "bundleIdentifier": "dev.kstbhh.rokado",
+      "name": "Rokado Next",
+      "developerName": "kstbhh",
+      "subtitle": "Made-up payments, for trying it out",
+      "localizedDescription": "An expense app over made-up payments. It knows no server and no account.",
+      "iconURL": "https://raw.githubusercontent.com/kstbhh/apps/main/rokado-icon.png",
+      "tintColor": "B02A20",
+      "versions": [
+        {
+          "version": "0.1.1133",
+          "buildVersion": "1133",
+          "date": "2026-12-29T14:51:59Z",
+          "localizedDescription": "What is left of a salary, in one stack in a loose strap. The round in the corner is the coin. Cash has its own mark.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1133/Rokado-0.1.1133.ipa",
+          "size": 43454687,
+          "sha256": "c3fbe2af964ae44f79777e1141d973d72d9bbe363a146323a37f24a96a67d447",
+          "minOSVersion": "27.2"
+        }
+      ],
+      "version": "0.1.1133",
+      "versionDate": "2026-12-29T14:51:59Z",
+      "versionDescription": "What is left of a salary, in one stack in a loose strap. The round in the corner is the coin. Cash has its own mark.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1133/Rokado-0.1.1133.ipa",
+      "size": 43454687
     }
   ],
   "news": []
