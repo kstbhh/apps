@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.218",
+          "buildVersion": "218",
+          "date": "2026-12-29T13:47:54Z",
+          "localizedDescription": "Finding scenes no longer gets stuck: if a video can't be read one way within 10 seconds, Shelf switches to the other way. The activity log shows scan progress.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.218/Shelf-1.0.218.ipa",
+          "size": 24024338,
+          "sha256": "76684cc45ef23d2ed5ed8859b5887a77c3bc3f83b25f6e56953397acea4151ac",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.217",
           "buildVersion": "217",
           "date": "2026-12-29T12:18:41Z",
@@ -52,23 +62,13 @@
           "size": 23686718,
           "sha256": "9a445bd123b55f7376af31ff67ce04794c4fed1be0e921cc4c80b77d8922b259",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.185",
-          "buildVersion": "185",
-          "date": "2026-12-29T07:59:15Z",
-          "localizedDescription": "Player: real thumbnails while scrubbing and swiping; subtitles import (.srt/.vtt/.ass/.zip), timing and style. Settings regrouped (Sources, Playback, Look & feel, Privacy, Catalog, Storage, Advanced) with search, repositories and updates screens. Motion and haptics pass, Haptics switch.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.185/Shelf-1.0.185.ipa",
-          "size": 23681094,
-          "sha256": "7769c121b97db8010e0d20773237536f9cfe8b9753d60f78dacd7449a8d8dc23",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.217",
-      "versionDate": "2026-12-29T12:18:41Z",
-      "versionDescription": "Settings without icons. Activity log covers playback, stream links, plugins, downloads and chapters. Find scenes button for downloaded videos.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.217/Shelf-1.0.217.ipa",
-      "size": 24012471
+      "version": "1.0.218",
+      "versionDate": "2026-12-29T13:47:54Z",
+      "versionDescription": "Finding scenes no longer gets stuck: if a video can't be read one way within 10 seconds, Shelf switches to the other way. The activity log shows scan progress.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.218/Shelf-1.0.218.ipa",
+      "size": 24024338
     }
   ],
   "news": []
