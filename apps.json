@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.185",
+          "buildVersion": "185",
+          "date": "2026-12-29T07:59:15Z",
+          "localizedDescription": "Player: real thumbnails while scrubbing and swiping; subtitles import (.srt/.vtt/.ass/.zip), timing and style. Settings regrouped (Sources, Playback, Look & feel, Privacy, Catalog, Storage, Advanced) with search, repositories and updates screens. Motion and haptics pass, Haptics switch.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.185/Shelf-1.0.185.ipa",
+          "size": 23681094,
+          "sha256": "7769c121b97db8010e0d20773237536f9cfe8b9753d60f78dacd7449a8d8dc23",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.104",
           "buildVersion": "104",
           "date": "2026-12-29T06:59:04Z",
@@ -52,23 +62,13 @@
           "size": 21839887,
           "sha256": "9ee2abdc8b15a8c1e44e1cf06efa889825430fc7e87207405be1359262f7d8ff",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.70",
-          "buildVersion": "70",
-          "date": "2026-12-28T14:55:27Z",
-          "localizedDescription": "Fix: finished HLS downloads were deleted as leftovers on iOS 26 (paths reported as /.nofollow/private/var/\u2026). Update before downloading again.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.70/Shelf-1.0.70.ipa",
-          "size": 21827452,
-          "sha256": "604291957a84c80b0873b892d02948413e5b144307b21d9698030f6aac5d716f",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.104",
-      "versionDate": "2026-12-29T06:59:04Z",
-      "versionDescription": "Fixes: turning a source off no longer crashes; Block screenshots applies at once; version labels match everywhere (Leaked, EN subs\u2026); Version priority has an EN subs row; HLS lab T2 retries with LiveContainer's task ids",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.104/Shelf-1.0.104.ipa",
-      "size": 22762629
+      "version": "1.0.185",
+      "versionDate": "2026-12-29T07:59:15Z",
+      "versionDescription": "Player: real thumbnails while scrubbing and swiping; subtitles import (.srt/.vtt/.ass/.zip), timing and style. Settings regrouped (Sources, Playback, Look & feel, Privacy, Catalog, Storage, Advanced) with search, repositories and updates screens. Motion and haptics pass, Haptics switch.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.185/Shelf-1.0.185.ipa",
+      "size": 23681094
     }
   ],
   "news": []
