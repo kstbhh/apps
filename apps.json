@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.188",
+          "buildVersion": "188",
+          "date": "2026-12-29T09:15:40Z",
+          "localizedDescription": "Scrubber no longer jumps (it fought swipe-seek); no black thumbnails; hold for 2\u00d7 and slide down to keep it, swipe down for 1\u00d7; version pill on the left; page opening glitch fixed",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.188/Shelf-1.0.188.ipa",
+          "size": 23686718,
+          "sha256": "9a445bd123b55f7376af31ff67ce04794c4fed1be0e921cc4c80b77d8922b259",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.185",
           "buildVersion": "185",
           "date": "2026-12-29T07:59:15Z",
@@ -52,23 +62,13 @@
           "size": 22018618,
           "sha256": "2dc63fa210f99cbb1d724652801861d074ae258f187d313a559641bda56654bd",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.72",
-          "buildVersion": "72",
-          "date": "2026-12-28T15:24:57Z",
-          "localizedDescription": "Cast photos on title pages; artwork cached smaller; Settings \u2192 Playback \u2192 Show subtitles (subtitles no longer come on by themselves for versions that aren't subtitled).",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.72/Shelf-1.0.72.ipa",
-          "size": 21839887,
-          "sha256": "9ee2abdc8b15a8c1e44e1cf06efa889825430fc7e87207405be1359262f7d8ff",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.185",
-      "versionDate": "2026-12-29T07:59:15Z",
-      "versionDescription": "Player: real thumbnails while scrubbing and swiping; subtitles import (.srt/.vtt/.ass/.zip), timing and style. Settings regrouped (Sources, Playback, Look & feel, Privacy, Catalog, Storage, Advanced) with search, repositories and updates screens. Motion and haptics pass, Haptics switch.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.185/Shelf-1.0.185.ipa",
-      "size": 23681094
+      "version": "1.0.188",
+      "versionDate": "2026-12-29T09:15:40Z",
+      "versionDescription": "Scrubber no longer jumps (it fought swipe-seek); no black thumbnails; hold for 2\u00d7 and slide down to keep it, swipe down for 1\u00d7; version pill on the left; page opening glitch fixed",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.188/Shelf-1.0.188.ipa",
+      "size": 23686718
     }
   ],
   "news": []
