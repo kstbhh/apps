@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.219",
+          "buildVersion": "219",
+          "date": "2026-12-29T13:53:33Z",
+          "localizedDescription": "Settings \u203a Storage \u203a Find chapters in downloads: finds chapters for every download that has none, or for all of them again, with progress and Stop.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.219/Shelf-1.0.219.ipa",
+          "size": 24051757,
+          "sha256": "ccb1a618157b625e60084eb8939719fea40dd0ffcece92b5b600bce8981acf58",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.218",
           "buildVersion": "218",
           "date": "2026-12-29T13:47:54Z",
@@ -52,23 +62,13 @@
           "size": 23688910,
           "sha256": "6023ff3dd5997d3379a77f39d5345658fc5ec85dca2b233598312dba36357261",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.188",
-          "buildVersion": "188",
-          "date": "2026-12-29T09:15:40Z",
-          "localizedDescription": "Scrubber no longer jumps (it fought swipe-seek); no black thumbnails; hold for 2\u00d7 and slide down to keep it, swipe down for 1\u00d7; version pill on the left; page opening glitch fixed",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.188/Shelf-1.0.188.ipa",
-          "size": 23686718,
-          "sha256": "9a445bd123b55f7376af31ff67ce04794c4fed1be0e921cc4c80b77d8922b259",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.218",
-      "versionDate": "2026-12-29T13:47:54Z",
-      "versionDescription": "Finding scenes no longer gets stuck: if a video can't be read one way within 10 seconds, Shelf switches to the other way. The activity log shows scan progress.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.218/Shelf-1.0.218.ipa",
-      "size": 24024338
+      "version": "1.0.219",
+      "versionDate": "2026-12-29T13:53:33Z",
+      "versionDescription": "Settings \u203a Storage \u203a Find chapters in downloads: finds chapters for every download that has none, or for all of them again, with progress and Stop.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.219/Shelf-1.0.219.ipa",
+      "size": 24051757
     }
   ],
   "news": []
