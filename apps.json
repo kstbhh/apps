@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.226",
+          "buildVersion": "226",
+          "date": "2026-12-30T09:44:38Z",
+          "localizedDescription": "Search for several tags at once: type them with + between, or use Add a tag on a tag's results. Needs a source that supports it; the sites list shows which were not asked.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.226/Shelf-1.0.226.ipa",
+          "size": 24212981,
+          "sha256": "9828832a5fe36656607abed98c74426ae26940a96f85f2969fb75865764d8900",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.225",
           "buildVersion": "225",
           "date": "2026-12-30T08:56:36Z",
@@ -52,23 +62,13 @@
           "size": 24170312,
           "sha256": "c869bd6a34b16efbb8dc0c99692cac9e668ca31fc4f017fc06c0108be00b9234",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.221",
-          "buildVersion": "221",
-          "date": "2026-12-30T03:10:25Z",
-          "localizedDescription": "Fewer, better chapters: close-ups no longer count as new scenes. New For you row on Home. Related titles match the one that's open more closely.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.221/Shelf-1.0.221.ipa",
-          "size": 24145977,
-          "sha256": "ec43227885a8ecb2df4ae4f132129f3ee8914b7fed3dffef02ee4257160e5f90",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.225",
-      "versionDate": "2026-12-30T08:56:36Z",
-      "versionDescription": "Censored spellings of the Abuse tag are understood. Tag rules match whole words.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.225/Shelf-1.0.225.ipa",
-      "size": 24175481
+      "version": "1.0.226",
+      "versionDate": "2026-12-30T09:44:38Z",
+      "versionDescription": "Search for several tags at once: type them with + between, or use Add a tag on a tag's results. Needs a source that supports it; the sites list shows which were not asked.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.226/Shelf-1.0.226.ipa",
+      "size": 24212981
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
