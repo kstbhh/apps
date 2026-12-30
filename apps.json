@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.222",
+          "buildVersion": "222",
+          "date": "2026-12-30T08:04:06Z",
+          "localizedDescription": "Playing from Settings opens the player right away. Tap a blurred photo to show the whole gallery. Chapter scans continue where they stopped. Downloads show their real quality.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.222/Shelf-1.0.222.ipa",
+          "size": 24170312,
+          "sha256": "c869bd6a34b16efbb8dc0c99692cac9e668ca31fc4f017fc06c0108be00b9234",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.221",
           "buildVersion": "221",
           "date": "2026-12-30T03:10:25Z",
@@ -52,23 +62,13 @@
           "size": 24024338,
           "sha256": "76684cc45ef23d2ed5ed8859b5887a77c3bc3f83b25f6e56953397acea4151ac",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.217",
-          "buildVersion": "217",
-          "date": "2026-12-29T12:18:41Z",
-          "localizedDescription": "Settings without icons. Activity log covers playback, stream links, plugins, downloads and chapters. Find scenes button for downloaded videos.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.217/Shelf-1.0.217.ipa",
-          "size": 24012471,
-          "sha256": "2ac7b57c083d92e15e35174322b0987a5bf33e2f87ec9ab1c7a1e07902349876",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.221",
-      "versionDate": "2026-12-30T03:10:25Z",
-      "versionDescription": "Fewer, better chapters: close-ups no longer count as new scenes. New For you row on Home. Related titles match the one that's open more closely.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.221/Shelf-1.0.221.ipa",
-      "size": 24145977
+      "version": "1.0.222",
+      "versionDate": "2026-12-30T08:04:06Z",
+      "versionDescription": "Playing from Settings opens the player right away. Tap a blurred photo to show the whole gallery. Chapter scans continue where they stopped. Downloads show their real quality.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.222/Shelf-1.0.222.ipa",
+      "size": 24170312
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
