@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.224",
+          "buildVersion": "224",
+          "date": "2026-12-30T08:33:00Z",
+          "localizedDescription": "Similar and For you use every genre. Search asks every site for censored tags again.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.224/Shelf-1.0.224.ipa",
+          "size": 24175816,
+          "sha256": "2c737d4514cc7f86ead88ac5df3a83c0e93e0f59c8a06c72bd335c19e0e441db",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.223",
           "buildVersion": "223",
           "date": "2026-12-30T08:20:13Z",
@@ -52,23 +62,13 @@
           "size": 24065503,
           "sha256": "f06e8f8eade81728559a14518cb4d20fc2d7bc4c5624c82d773d85c4c4324a5c",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.219",
-          "buildVersion": "219",
-          "date": "2026-12-29T13:53:33Z",
-          "localizedDescription": "Settings \u203a Storage \u203a Find chapters in downloads: finds chapters for every download that has none, or for all of them again, with progress and Stop.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.219/Shelf-1.0.219.ipa",
-          "size": 24051757,
-          "sha256": "ccb1a618157b625e60084eb8939719fea40dd0ffcece92b5b600bce8981acf58",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.223",
-      "versionDate": "2026-12-30T08:20:13Z",
-      "versionDescription": "Similar and For you ignore picture-quality and other empty tags. Censored tag names are understood or left out of site searches.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.223/Shelf-1.0.223.ipa",
-      "size": 24175974
+      "version": "1.0.224",
+      "versionDate": "2026-12-30T08:33:00Z",
+      "versionDescription": "Similar and For you use every genre. Search asks every site for censored tags again.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.224/Shelf-1.0.224.ipa",
+      "size": 24175816
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
