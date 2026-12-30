@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.221",
+          "buildVersion": "221",
+          "date": "2026-12-30T03:10:25Z",
+          "localizedDescription": "Fewer, better chapters: close-ups no longer count as new scenes. New For you row on Home. Related titles match the one that's open more closely.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.221/Shelf-1.0.221.ipa",
+          "size": 24145977,
+          "sha256": "ec43227885a8ecb2df4ae4f132129f3ee8914b7fed3dffef02ee4257160e5f90",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.220",
           "buildVersion": "220",
           "date": "2026-12-29T15:00:24Z",
@@ -52,23 +62,13 @@
           "size": 24012471,
           "sha256": "2ac7b57c083d92e15e35174322b0987a5bf33e2f87ec9ab1c7a1e07902349876",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.216",
-          "buildVersion": "216",
-          "date": "2026-12-29T11:18:10Z",
-          "localizedDescription": "New player: swipe to seek with the live picture, one progress pill with settings and list cards, speed stepper, chapters on the progress bar (from the file, the site's plugin, or scene detection).",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.216/Shelf-1.0.216.ipa",
-          "size": 23933222,
-          "sha256": "cf6ba172b8a7674a56a9e57562f2707601fe647bfb59116f283cec0eedcc45ab",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.220",
-      "versionDate": "2026-12-29T15:00:24Z",
-      "versionDescription": "Title pages no longer jump to a too-wide layout when they open. The activity log marks what you did yourself and tells downloads of one title apart. Pages opened again within a few minutes load at once. Sources that stop finding anything say so.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.220/Shelf-1.0.220.ipa",
-      "size": 24065503
+      "version": "1.0.221",
+      "versionDate": "2026-12-30T03:10:25Z",
+      "versionDescription": "Fewer, better chapters: close-ups no longer count as new scenes. New For you row on Home. Related titles match the one that's open more closely.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.221/Shelf-1.0.221.ipa",
+      "size": 24145977
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
