@@ -80,6 +80,16 @@
       "tintColor": "B02A20",
       "versions": [
         {
+          "version": "0.1.1149",
+          "buildVersion": "1149",
+          "date": "2026-12-30T03:33:29Z",
+          "localizedDescription": "Nothing the bank writes is added before you touch Confirm. All banks and cards in one row on You. Type a category of your own, such as Fuel.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1149/Rokado-0.1.1149.ipa",
+          "size": 43694827,
+          "sha256": "16bb8dab2bb6380e652c9864bec9d88c3769fe4b2657d8af71b1f75d46172423",
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "0.1.1138",
           "buildVersion": "1138",
           "date": "2026-12-30T02:07:25Z",
@@ -100,11 +110,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "0.1.1138",
-      "versionDate": "2026-12-30T02:07:25Z",
-      "versionDescription": "Every big bank and wallet has its own sign now. The coin on You lights your code evenly while it turns.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1138/Rokado-0.1.1138.ipa",
-      "size": 43559965
+      "version": "0.1.1149",
+      "versionDate": "2026-12-30T03:33:29Z",
+      "versionDescription": "Nothing the bank writes is added before you touch Confirm. All banks and cards in one row on You. Type a category of your own, such as Fuel.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1149/Rokado-0.1.1149.ipa",
+      "size": 43694827
     }
   ],
   "news": []
