@@ -80,6 +80,16 @@
       "tintColor": "B02A20",
       "versions": [
         {
+          "version": "0.1.1154",
+          "buildVersion": "1154",
+          "date": "2026-12-30T05:21:50Z",
+          "localizedDescription": "One touch on Confirm takes only what is sure. A payment with no category, or far more than usual, is asked about first. A new shop says \"first time\".",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1154/Rokado-0.1.1154.ipa",
+          "size": 43708459,
+          "sha256": "f1c880f27b384ad2ebf0a6a7bbb999bc2f6c4db480678340a92f987e6966d5b2",
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "0.1.1149",
           "buildVersion": "1149",
           "date": "2026-12-30T03:33:29Z",
@@ -98,23 +108,13 @@
           "size": 43559965,
           "sha256": "8086a674ca8b676277984fcac15bd81be50e7c1b798467f3bc307cc4b3b8fabc",
           "minOSVersion": "27.2"
-        },
-        {
-          "version": "0.1.1133",
-          "buildVersion": "1133",
-          "date": "2026-12-29T14:51:59Z",
-          "localizedDescription": "What is left of a salary, in one stack in a loose strap. The round in the corner is the coin. Cash has its own mark.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1133/Rokado-0.1.1133.ipa",
-          "size": 43454687,
-          "sha256": "c3fbe2af964ae44f79777e1141d973d72d9bbe363a146323a37f24a96a67d447",
-          "minOSVersion": "27.2"
         }
       ],
-      "version": "0.1.1149",
-      "versionDate": "2026-12-30T03:33:29Z",
-      "versionDescription": "Nothing the bank writes is added before you touch Confirm. All banks and cards in one row on You. Type a category of your own, such as Fuel.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1149/Rokado-0.1.1149.ipa",
-      "size": 43694827
+      "version": "0.1.1154",
+      "versionDate": "2026-12-30T05:21:50Z",
+      "versionDescription": "One touch on Confirm takes only what is sure. A payment with no category, or far more than usual, is asked about first. A new shop says \"first time\".",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1154/Rokado-0.1.1154.ipa",
+      "size": 43708459
     }
   ],
   "news": []
