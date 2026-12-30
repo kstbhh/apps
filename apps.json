@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.225",
+          "buildVersion": "225",
+          "date": "2026-12-30T08:56:36Z",
+          "localizedDescription": "Censored spellings of the Abuse tag are understood. Tag rules match whole words.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.225/Shelf-1.0.225.ipa",
+          "size": 24175481,
+          "sha256": "78405c91fbba9e5c2dd950d6cd001f881ca402297b9e8b1892e2288717e96293",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.224",
           "buildVersion": "224",
           "date": "2026-12-30T08:33:00Z",
@@ -52,23 +62,13 @@
           "size": 24145977,
           "sha256": "ec43227885a8ecb2df4ae4f132129f3ee8914b7fed3dffef02ee4257160e5f90",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.220",
-          "buildVersion": "220",
-          "date": "2026-12-29T15:00:24Z",
-          "localizedDescription": "Title pages no longer jump to a too-wide layout when they open. The activity log marks what you did yourself and tells downloads of one title apart. Pages opened again within a few minutes load at once. Sources that stop finding anything say so.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.220/Shelf-1.0.220.ipa",
-          "size": 24065503,
-          "sha256": "f06e8f8eade81728559a14518cb4d20fc2d7bc4c5624c82d773d85c4c4324a5c",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.224",
-      "versionDate": "2026-12-30T08:33:00Z",
-      "versionDescription": "Similar and For you use every genre. Search asks every site for censored tags again.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.224/Shelf-1.0.224.ipa",
-      "size": 24175816
+      "version": "1.0.225",
+      "versionDate": "2026-12-30T08:56:36Z",
+      "versionDescription": "Censored spellings of the Abuse tag are understood. Tag rules match whole words.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.225/Shelf-1.0.225.ipa",
+      "size": 24175481
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
