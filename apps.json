@@ -80,6 +80,16 @@
       "tintColor": "B02A20",
       "versions": [
         {
+          "version": "0.1.1191",
+          "buildVersion": "1191",
+          "date": "2026-12-30T12:42:28Z",
+          "localizedDescription": "Payments out of your bank's emails: connect Gmail under You, Bank messages. With made-up emails here.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1191/Rokado-0.1.1191.ipa",
+          "size": 43964957,
+          "sha256": "8ba54768da56e674574f87bca15d2af83c37a4d365ec5e335610945a9e976ad0",
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "0.1.1154",
           "buildVersion": "1154",
           "date": "2026-12-30T05:21:50Z",
@@ -98,23 +108,13 @@
           "size": 43694827,
           "sha256": "16bb8dab2bb6380e652c9864bec9d88c3769fe4b2657d8af71b1f75d46172423",
           "minOSVersion": "27.2"
-        },
-        {
-          "version": "0.1.1138",
-          "buildVersion": "1138",
-          "date": "2026-12-30T02:07:25Z",
-          "localizedDescription": "Every big bank and wallet has its own sign now. The coin on You lights your code evenly while it turns.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1138/Rokado-0.1.1138.ipa",
-          "size": 43559965,
-          "sha256": "8086a674ca8b676277984fcac15bd81be50e7c1b798467f3bc307cc4b3b8fabc",
-          "minOSVersion": "27.2"
         }
       ],
-      "version": "0.1.1154",
-      "versionDate": "2026-12-30T05:21:50Z",
-      "versionDescription": "One touch on Confirm takes only what is sure. A payment with no category, or far more than usual, is asked about first. A new shop says \"first time\".",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1154/Rokado-0.1.1154.ipa",
-      "size": 43708459
+      "version": "0.1.1191",
+      "versionDate": "2026-12-30T12:42:28Z",
+      "versionDescription": "Payments out of your bank's emails: connect Gmail under You, Bank messages. With made-up emails here.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1191/Rokado-0.1.1191.ipa",
+      "size": 43964957
     }
   ],
   "news": []
