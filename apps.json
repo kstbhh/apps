@@ -80,6 +80,16 @@
       "tintColor": "B02A20",
       "versions": [
         {
+          "version": "0.1.1138",
+          "buildVersion": "1138",
+          "date": "2026-12-30T02:07:25Z",
+          "localizedDescription": "Every big bank and wallet has its own sign now. The coin on You lights your code evenly while it turns.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1138/Rokado-0.1.1138.ipa",
+          "size": 43559965,
+          "sha256": "8086a674ca8b676277984fcac15bd81be50e7c1b798467f3bc307cc4b3b8fabc",
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "0.1.1133",
           "buildVersion": "1133",
           "date": "2026-12-29T14:51:59Z",
@@ -90,11 +100,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "0.1.1133",
-      "versionDate": "2026-12-29T14:51:59Z",
-      "versionDescription": "What is left of a salary, in one stack in a loose strap. The round in the corner is the coin. Cash has its own mark.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1133/Rokado-0.1.1133.ipa",
-      "size": 43454687
+      "version": "0.1.1138",
+      "versionDate": "2026-12-30T02:07:25Z",
+      "versionDescription": "Every big bank and wallet has its own sign now. The coin on You lights your code evenly while it turns.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1138/Rokado-0.1.1138.ipa",
+      "size": 43559965
     }
   ],
   "news": []
