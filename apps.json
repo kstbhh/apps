@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.227",
+          "buildVersion": "227",
+          "date": "2026-12-30T11:31:48Z",
+          "localizedDescription": "Remove unused tag check code and an unused count.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.227/Shelf-1.0.227.ipa",
+          "size": 24212741,
+          "sha256": "c0d3c32bcceac9f5ba9fedf66808522294006a227532825e79ca316ec3c787a2",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.226",
           "buildVersion": "226",
           "date": "2026-12-30T09:44:38Z",
@@ -52,23 +62,13 @@
           "size": 24175974,
           "sha256": "cdd5e02b6c97bed847513c3f296becfffc246b15cd4f1a821b64c75e07a9b053",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.222",
-          "buildVersion": "222",
-          "date": "2026-12-30T08:04:06Z",
-          "localizedDescription": "Playing from Settings opens the player right away. Tap a blurred photo to show the whole gallery. Chapter scans continue where they stopped. Downloads show their real quality.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.222/Shelf-1.0.222.ipa",
-          "size": 24170312,
-          "sha256": "c869bd6a34b16efbb8dc0c99692cac9e668ca31fc4f017fc06c0108be00b9234",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.226",
-      "versionDate": "2026-12-30T09:44:38Z",
-      "versionDescription": "Search for several tags at once: type them with + between, or use Add a tag on a tag's results. Needs a source that supports it; the sites list shows which were not asked.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.226/Shelf-1.0.226.ipa",
-      "size": 24212981
+      "version": "1.0.227",
+      "versionDate": "2026-12-30T11:31:48Z",
+      "versionDescription": "Remove unused tag check code and an unused count.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.227/Shelf-1.0.227.ipa",
+      "size": 24212741
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
