@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.228",
+          "buildVersion": "228",
+          "date": "2026-12-31T12:45:24Z",
+          "localizedDescription": "New name and look: Yako. New Home, title pages, player controls, lock screen and Library. iPad layout, Discreet mode and a choice of app icon.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.228/Shelf-1.0.228.ipa",
+          "size": 24144022,
+          "sha256": "7baef20512a7f07cb6c0ce2065232d86a51298854ac21f151331047a8d1f72be",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.227",
           "buildVersion": "227",
           "date": "2026-12-30T11:31:48Z",
@@ -52,23 +62,13 @@
           "size": 24175816,
           "sha256": "2c737d4514cc7f86ead88ac5df3a83c0e93e0f59c8a06c72bd335c19e0e441db",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.223",
-          "buildVersion": "223",
-          "date": "2026-12-30T08:20:13Z",
-          "localizedDescription": "Similar and For you ignore picture-quality and other empty tags. Censored tag names are understood or left out of site searches.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.223/Shelf-1.0.223.ipa",
-          "size": 24175974,
-          "sha256": "cdd5e02b6c97bed847513c3f296becfffc246b15cd4f1a821b64c75e07a9b053",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.227",
-      "versionDate": "2026-12-30T11:31:48Z",
-      "versionDescription": "Remove unused tag check code and an unused count.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.227/Shelf-1.0.227.ipa",
-      "size": 24212741
+      "version": "1.0.228",
+      "versionDate": "2026-12-31T12:45:24Z",
+      "versionDescription": "New name and look: Yako. New Home, title pages, player controls, lock screen and Library. iPad layout, Discreet mode and a choice of app icon.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.228/Shelf-1.0.228.ipa",
+      "size": 24144022
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
