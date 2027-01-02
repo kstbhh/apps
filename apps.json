@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.232",
+          "buildVersion": "232",
+          "date": "2027-01-02T08:36:46Z",
+          "localizedDescription": "Add codes: paste a list of codes into Saved, even a long or messy one. Sites that support it now show their own categories. Trailers always start at normal speed. Names for saved titles fill in once you're back online.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.232/Shelf-1.0.232.ipa",
+          "size": 24272943,
+          "sha256": "1b544e1c1658ae3061c781d62408e4f52c0d8f6089ecdb6619467ea03df7fab7",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.231",
           "buildVersion": "231",
           "date": "2027-01-01T19:55:26Z",
@@ -52,23 +62,13 @@
           "size": 24212741,
           "sha256": "c0d3c32bcceac9f5ba9fedf66808522294006a227532825e79ca316ec3c787a2",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.226",
-          "buildVersion": "226",
-          "date": "2026-12-30T09:44:38Z",
-          "localizedDescription": "Search for several tags at once: type them with + between, or use Add a tag on a tag's results. Needs a source that supports it; the sites list shows which were not asked.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.226/Shelf-1.0.226.ipa",
-          "size": 24212981,
-          "sha256": "9828832a5fe36656607abed98c74426ae26940a96f85f2969fb75865764d8900",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.231",
-      "versionDate": "2027-01-01T19:55:26Z",
-      "versionDescription": "Tapping a title in Similar opens it and Back returns to the list. Long lists keep loading to the end.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.231/Shelf-1.0.231.ipa",
-      "size": 24159490
+      "version": "1.0.232",
+      "versionDate": "2027-01-02T08:36:46Z",
+      "versionDescription": "Add codes: paste a list of codes into Saved, even a long or messy one. Sites that support it now show their own categories. Trailers always start at normal speed. Names for saved titles fill in once you're back online.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.232/Shelf-1.0.232.ipa",
+      "size": 24272943
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
