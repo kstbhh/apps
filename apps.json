@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.233",
+          "buildVersion": "233",
+          "date": "2027-01-02T10:25:21Z",
+          "localizedDescription": "Search understands loose words and misspellings, and shows related results. Titles and names prefer the English your sources already have. Small fixes.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.233/Shelf-1.0.233.ipa",
+          "size": 24393982,
+          "sha256": "56ff310c98cab79c56d3b6de4e7d68e3c902b081c04741da952e6ddd1349664d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.232",
           "buildVersion": "232",
           "date": "2027-01-02T08:36:46Z",
@@ -52,23 +62,13 @@
           "size": 24144022,
           "sha256": "7baef20512a7f07cb6c0ce2065232d86a51298854ac21f151331047a8d1f72be",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.227",
-          "buildVersion": "227",
-          "date": "2026-12-30T11:31:48Z",
-          "localizedDescription": "Remove unused tag check code and an unused count.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.227/Shelf-1.0.227.ipa",
-          "size": 24212741,
-          "sha256": "c0d3c32bcceac9f5ba9fedf66808522294006a227532825e79ca316ec3c787a2",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.232",
-      "versionDate": "2027-01-02T08:36:46Z",
-      "versionDescription": "Add codes: paste a list of codes into Saved, even a long or messy one. Sites that support it now show their own categories. Trailers always start at normal speed. Names for saved titles fill in once you're back online.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.232/Shelf-1.0.232.ipa",
-      "size": 24272943
+      "version": "1.0.233",
+      "versionDate": "2027-01-02T10:25:21Z",
+      "versionDescription": "Search understands loose words and misspellings, and shows related results. Titles and names prefer the English your sources already have. Small fixes.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.233/Shelf-1.0.233.ipa",
+      "size": 24393982
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
