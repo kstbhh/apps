@@ -80,6 +80,16 @@
       "tintColor": "B02A20",
       "versions": [
         {
+          "version": "0.1.1195",
+          "buildVersion": "1195",
+          "date": "2027-01-02T08:50:11Z",
+          "localizedDescription": "Touch the coin on your own page: it comes up into your hand and a finger spins it any way. Its other side has your letters, struck in metal.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1195/Rokado-0.1.1195.ipa",
+          "size": 43996251,
+          "sha256": "45ec99419f33cdbcb2b55956ee169b9246b9dcc5b9d22d2a375b91e15d455581",
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "0.1.1191",
           "buildVersion": "1191",
           "date": "2026-12-30T12:42:28Z",
@@ -98,23 +108,13 @@
           "size": 43708459,
           "sha256": "f1c880f27b384ad2ebf0a6a7bbb999bc2f6c4db480678340a92f987e6966d5b2",
           "minOSVersion": "27.2"
-        },
-        {
-          "version": "0.1.1149",
-          "buildVersion": "1149",
-          "date": "2026-12-30T03:33:29Z",
-          "localizedDescription": "Nothing the bank writes is added before you touch Confirm. All banks and cards in one row on You. Type a category of your own, such as Fuel.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1149/Rokado-0.1.1149.ipa",
-          "size": 43694827,
-          "sha256": "16bb8dab2bb6380e652c9864bec9d88c3769fe4b2657d8af71b1f75d46172423",
-          "minOSVersion": "27.2"
         }
       ],
-      "version": "0.1.1191",
-      "versionDate": "2026-12-30T12:42:28Z",
-      "versionDescription": "Payments out of your bank's emails: connect Gmail under You, Bank messages. With made-up emails here.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1191/Rokado-0.1.1191.ipa",
-      "size": 43964957
+      "version": "0.1.1195",
+      "versionDate": "2027-01-02T08:50:11Z",
+      "versionDescription": "Touch the coin on your own page: it comes up into your hand and a finger spins it any way. Its other side has your letters, struck in metal.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/rokado-0.1.1195/Rokado-0.1.1195.ipa",
+      "size": 43996251
     }
   ],
   "news": []
