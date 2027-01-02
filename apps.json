@@ -14,6 +14,16 @@
       "tintColor": "D89A2C",
       "versions": [
         {
+          "version": "1.0.248",
+          "buildVersion": "248",
+          "date": "2027-01-02T18:50:59Z",
+          "localizedDescription": "Videos play again after iOS resets its media services, and a reconnect keeps your place. Failed downloads look for another link. Chapter scans continue after the app was closed. Steadier connections and syncing.",
+          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.248/Shelf-1.0.248.ipa",
+          "size": 24967227,
+          "sha256": "d763845f8740856fca62f4eeb98248a907a83f9f5fdf31e196a0958393320edd",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.244",
           "buildVersion": "244",
           "date": "2027-01-02T13:08:51Z",
@@ -52,23 +62,13 @@
           "size": 24159490,
           "sha256": "9879f42c02673e8c398fab9638df67498774082649d543a6ba75f236b679c0eb",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.230",
-          "buildVersion": "230",
-          "date": "2027-01-01T14:50:43Z",
-          "localizedDescription": "Real trailers play before short clips. Stuck downloads look for another link, then other sources. Links known to be dead are skipped. Pause all and Resume all in Downloads.",
-          "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.230/Shelf-1.0.230.ipa",
-          "size": 24157612,
-          "sha256": "13741a438aa81a7d516c97d541b6bda18c89f0ac120f13610d94000950a03c9f",
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.244",
-      "versionDate": "2027-01-02T13:08:51Z",
-      "versionDescription": "Make your own lists. Save an encrypted backup, or keep your devices in sync through your own server. Each photo shows once. The app icon can be changed in LiveContainer. Small fixes.",
-      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.244/Shelf-1.0.244.ipa",
-      "size": 24935975
+      "version": "1.0.248",
+      "versionDate": "2027-01-02T18:50:59Z",
+      "versionDescription": "Videos play again after iOS resets its media services, and a reconnect keeps your place. Failed downloads look for another link. Chapter scans continue after the app was closed. Steadier connections and syncing.",
+      "downloadURL": "https://github.com/kstbhh/apps/releases/download/shelf-1.0.248/Shelf-1.0.248.ipa",
+      "size": 24967227
     },
     {
       "bundleIdentifier": "dev.kstbhh.rokado",
